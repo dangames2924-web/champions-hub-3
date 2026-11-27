@@ -1,0 +1,32 @@
+# Sorteia 1 espécie (executado na posição do marcador do campo)
+execute store result score #r champions run random value 1..30
+execute if score #r champions matches 1 positioned ~8 ~1 ~22 run spawnpokemonat ~ ~ ~ pidgey level=8
+execute if score #r champions matches 2 positioned ~34 ~1 ~-23 run spawnpokemonat ~ ~ ~ rattata level=8
+execute if score #r champions matches 3 positioned ~26 ~1 ~13 run spawnpokemonat ~ ~ ~ caterpie level=6
+execute if score #r champions matches 4 positioned ~30 ~1 ~-27 run spawnpokemonat ~ ~ ~ weedle level=6
+execute if score #r champions matches 5 positioned ~32 ~1 ~18 run spawnpokemonat ~ ~ ~ oddish level=12
+execute if score #r champions matches 6 positioned ~9 ~1 ~-17 run spawnpokemonat ~ ~ ~ bellsprout level=12
+execute if score #r champions matches 7 positioned ~-35 ~1 ~-10 run spawnpokemonat ~ ~ ~ paras level=14
+execute if score #r champions matches 8 positioned ~-23 ~1 ~24 run spawnpokemonat ~ ~ ~ venonat level=14
+execute if score #r champions matches 9 positioned ~-31 ~1 ~23 run spawnpokemonat ~ ~ ~ meowth level=14
+execute if score #r champions matches 10 positioned ~5 ~1 ~21 run spawnpokemonat ~ ~ ~ psyduck level=16
+execute if score #r champions matches 11 positioned ~21 ~1 ~34 run spawnpokemonat ~ ~ ~ poliwag level=12
+execute if score #r champions matches 12 positioned ~-38 ~1 ~6 run spawnpokemonat ~ ~ ~ growlithe level=18
+execute if score #r champions matches 13 positioned ~5 ~1 ~-24 run spawnpokemonat ~ ~ ~ ponyta level=20
+execute if score #r champions matches 14 positioned ~6 ~1 ~25 run spawnpokemonat ~ ~ ~ tauros level=24
+execute if score #r champions matches 15 positioned ~-9 ~1 ~-30 run spawnpokemonat ~ ~ ~ eevee level=18
+execute if score #r champions matches 16 positioned ~34 ~1 ~-27 run spawnpokemonat ~ ~ ~ hoppip level=10
+execute if score #r champions matches 17 positioned ~-19 ~1 ~-21 run spawnpokemonat ~ ~ ~ sunkern level=10
+execute if score #r champions matches 18 positioned ~-5 ~1 ~-20 run spawnpokemonat ~ ~ ~ wooper level=12
+execute if score #r champions matches 19 positioned ~3 ~1 ~-28 run spawnpokemonat ~ ~ ~ mareep level=14
+execute if score #r champions matches 20 positioned ~-3 ~1 ~-3 run spawnpokemonat ~ ~ ~ marill level=14
+execute if score #r champions matches 21 positioned ~-15 ~1 ~-32 run spawnpokemonat ~ ~ ~ aipom level=16
+execute if score #r champions matches 22 positioned ~-9 ~1 ~-21 run spawnpokemonat ~ ~ ~ zigzagoon level=8
+execute if score #r champions matches 23 positioned ~36 ~1 ~11 run spawnpokemonat ~ ~ ~ taillow level=10
+execute if score #r champions matches 24 positioned ~-14 ~1 ~-7 run spawnpokemonat ~ ~ ~ wurmple level=6
+execute if score #r champions matches 25 positioned ~17 ~1 ~-10 run spawnpokemonat ~ ~ ~ lotad level=12
+execute if score #r champions matches 26 positioned ~-4 ~1 ~7 run spawnpokemonat ~ ~ ~ seedot level=12
+execute if score #r champions matches 27 positioned ~-37 ~1 ~15 run spawnpokemonat ~ ~ ~ shroomish level=12
+execute if score #r champions matches 28 positioned ~5 ~1 ~6 run spawnpokemonat ~ ~ ~ roselia level=20
+execute if score #r champions matches 29 positioned ~-36 ~1 ~21 run spawnpokemonat ~ ~ ~ skitty level=14
+execute if score #r champions matches 30 positioned ~19 ~1 ~4 run spawnpokemonat ~ ~ ~ plusle level=16

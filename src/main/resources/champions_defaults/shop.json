@@ -1,0 +1,1738 @@
+{
+ "i_poke_ball": {
+  "type": "item",
+  "item": "cobblemon:poke_ball",
+  "count": 10,
+  "cost": 100,
+  "label": "Poké Ball x10"
+ },
+ "i_great_ball": {
+  "type": "item",
+  "item": "cobblemon:great_ball",
+  "count": 10,
+  "cost": 250,
+  "label": "Great Ball x10"
+ },
+ "i_ultra_ball": {
+  "type": "item",
+  "item": "cobblemon:ultra_ball",
+  "count": 10,
+  "cost": 500,
+  "label": "Ultra Ball x10"
+ },
+ "i_master_ball": {
+  "type": "item",
+  "item": "cobblemon:master_ball",
+  "count": 1,
+  "cost": 3000,
+  "label": "Master Ball"
+ },
+ "i_potion": {
+  "type": "item",
+  "item": "cobblemon:potion",
+  "count": 5,
+  "cost": 100,
+  "label": "Potion x5"
+ },
+ "i_super_potion": {
+  "type": "item",
+  "item": "cobblemon:super_potion",
+  "count": 5,
+  "cost": 200,
+  "label": "Super Potion x5"
+ },
+ "i_hyper_potion": {
+  "type": "item",
+  "item": "cobblemon:hyper_potion",
+  "count": 5,
+  "cost": 350,
+  "label": "Hyper Potion x5"
+ },
+ "i_max_potion": {
+  "type": "item",
+  "item": "cobblemon:max_potion",
+  "count": 3,
+  "cost": 450,
+  "label": "Max Potion x3"
+ },
+ "i_full_restore": {
+  "type": "item",
+  "item": "cobblemon:full_restore",
+  "count": 3,
+  "cost": 600,
+  "label": "Full Restore x3"
+ },
+ "i_revive": {
+  "type": "item",
+  "item": "cobblemon:revive",
+  "count": 3,
+  "cost": 500,
+  "label": "Revive x3"
+ },
+ "i_max_revive": {
+  "type": "item",
+  "item": "cobblemon:max_revive",
+  "count": 2,
+  "cost": 800,
+  "label": "Max Revive x2"
+ },
+ "i_leftovers": {
+  "type": "item",
+  "item": "cobblemon:leftovers",
+  "count": 1,
+  "cost": 600,
+  "label": "Leftovers"
+ },
+ "i_life_orb": {
+  "type": "item",
+  "item": "cobblemon:life_orb",
+  "count": 1,
+  "cost": 800,
+  "label": "Life Orb"
+ },
+ "i_choice_band": {
+  "type": "item",
+  "item": "cobblemon:choice_band",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Band"
+ },
+ "i_choice_specs": {
+  "type": "item",
+  "item": "cobblemon:choice_specs",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Specs"
+ },
+ "i_choice_scarf": {
+  "type": "item",
+  "item": "cobblemon:choice_scarf",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Scarf"
+ },
+ "i_assault_vest": {
+  "type": "item",
+  "item": "cobblemon:assault_vest",
+  "count": 1,
+  "cost": 700,
+  "label": "Assault Vest"
+ },
+ "i_focus_sash": {
+  "type": "item",
+  "item": "cobblemon:focus_sash",
+  "count": 1,
+  "cost": 500,
+  "label": "Focus Sash"
+ },
+ "i_rocky_helmet": {
+  "type": "item",
+  "item": "cobblemon:rocky_helmet",
+  "count": 1,
+  "cost": 400,
+  "label": "Rocky Helmet"
+ },
+ "i_expert_belt": {
+  "type": "item",
+  "item": "cobblemon:expert_belt",
+  "count": 1,
+  "cost": 500,
+  "label": "Expert Belt"
+ },
+ "i_eviolite": {
+  "type": "item",
+  "item": "cobblemon:eviolite",
+  "count": 1,
+  "cost": 500,
+  "label": "Eviolite"
+ },
+ "i_wise_glasses": {
+  "type": "item",
+  "item": "cobblemon:wise_glasses",
+  "count": 1,
+  "cost": 500,
+  "label": "Wise Glasses"
+ },
+ "t_hp_up": {
+  "type": "item",
+  "item": "cobblemon:hp_up",
+  "count": 1,
+  "cost": 150,
+  "label": "HP Up"
+ },
+ "t_protein": {
+  "type": "item",
+  "item": "cobblemon:protein",
+  "count": 1,
+  "cost": 150,
+  "label": "Protein"
+ },
+ "t_iron": {
+  "type": "item",
+  "item": "cobblemon:iron",
+  "count": 1,
+  "cost": 150,
+  "label": "Iron"
+ },
+ "t_calcium": {
+  "type": "item",
+  "item": "cobblemon:calcium",
+  "count": 1,
+  "cost": 150,
+  "label": "Calcium"
+ },
+ "t_zinc": {
+  "type": "item",
+  "item": "cobblemon:zinc",
+  "count": 1,
+  "cost": 150,
+  "label": "Zinc"
+ },
+ "t_carbos": {
+  "type": "item",
+  "item": "cobblemon:carbos",
+  "count": 1,
+  "cost": 150,
+  "label": "Carbos"
+ },
+ "t_rare_candy": {
+  "type": "item",
+  "item": "cobblemon:rare_candy",
+  "count": 5,
+  "cost": 400,
+  "label": "Rare Candy x5"
+ },
+ "t_exp_candy_xl": {
+  "type": "item",
+  "item": "cobblemon:exp_candy_xl",
+  "count": 1,
+  "cost": 300,
+  "label": "Exp. Candy XL"
+ },
+ "t_pp_up": {
+  "type": "item",
+  "item": "cobblemon:pp_up",
+  "count": 3,
+  "cost": 200,
+  "label": "PP Up x3"
+ },
+ "t_pp_max": {
+  "type": "item",
+  "item": "cobblemon:pp_max",
+  "count": 1,
+  "cost": 400,
+  "label": "PP Max"
+ },
+ "t_ability_capsule": {
+  "type": "item",
+  "item": "cobblemon:ability_capsule",
+  "count": 1,
+  "cost": 600,
+  "label": "Ability Capsule"
+ },
+ "t_ability_patch": {
+  "type": "item",
+  "item": "cobblemon:ability_patch",
+  "count": 1,
+  "cost": 1500,
+  "label": "Ability Patch"
+ },
+ "s_lvl1": {
+  "type": "edit",
+  "slot": 1,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 1 → Nv.50"
+ },
+ "s_lvl2": {
+  "type": "edit",
+  "slot": 2,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 2 → Nv.50"
+ },
+ "s_lvl3": {
+  "type": "edit",
+  "slot": 3,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 3 → Nv.50"
+ },
+ "s_lvl4": {
+  "type": "edit",
+  "slot": 4,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 4 → Nv.50"
+ },
+ "s_lvl5": {
+  "type": "edit",
+  "slot": 5,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 5 → Nv.50"
+ },
+ "s_lvl6": {
+  "type": "edit",
+  "slot": 6,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 6 → Nv.50"
+ },
+ "s_nat_adamant": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=adamant",
+  "cost": 300,
+  "label": "Natureza Adamant (slot 1)"
+ },
+ "s_nat_jolly": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=jolly",
+  "cost": 300,
+  "label": "Natureza Jolly (slot 1)"
+ },
+ "s_nat_modest": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=modest",
+  "cost": 300,
+  "label": "Natureza Modest (slot 1)"
+ },
+ "s_nat_timid": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=timid",
+  "cost": 300,
+  "label": "Natureza Timid (slot 1)"
+ },
+ "s_nat_bold": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=bold",
+  "cost": 300,
+  "label": "Natureza Bold (slot 1)"
+ },
+ "s_nat_calm": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=calm",
+  "cost": 300,
+  "label": "Natureza Calm (slot 1)"
+ },
+ "s_heal": {
+  "type": "heal"
+ },
+ "s_reward": {
+  "type": "reward"
+ },
+ "s_reroll": {
+  "type": "reroll"
+ },
+ "m_facade": {
+  "type": "command",
+  "cmd": "givetm facade {player}",
+  "cost": 250,
+  "label": "TM Facade"
+ },
+ "m_hypervoice": {
+  "type": "command",
+  "cmd": "givetm hypervoice {player}",
+  "cost": 250,
+  "label": "TM Hyper Voice"
+ },
+ "m_bodyslam": {
+  "type": "command",
+  "cmd": "givetm bodyslam {player}",
+  "cost": 250,
+  "label": "TM Body Slam"
+ },
+ "m_protect": {
+  "type": "command",
+  "cmd": "givetm protect {player}",
+  "cost": 250,
+  "label": "TM Protect"
+ },
+ "m_substitute": {
+  "type": "command",
+  "cmd": "givetm substitute {player}",
+  "cost": 250,
+  "label": "TM Substitute"
+ },
+ "m_swordsdance": {
+  "type": "command",
+  "cmd": "givetm swordsdance {player}",
+  "cost": 250,
+  "label": "TM Swords Dance"
+ },
+ "m_rest": {
+  "type": "command",
+  "cmd": "givetm rest {player}",
+  "cost": 250,
+  "label": "TM Rest"
+ },
+ "m_doubleedge": {
+  "type": "command",
+  "cmd": "givetm doubleedge {player}",
+  "cost": 250,
+  "label": "TM Double-Edge"
+ },
+ "m_helpinghand": {
+  "type": "command",
+  "cmd": "givetm helpinghand {player}",
+  "cost": 250,
+  "label": "TM Helping Hand"
+ },
+ "m_recover": {
+  "type": "command",
+  "cmd": "givetm recover {player}",
+  "cost": 250,
+  "label": "TM Recover"
+ },
+ "m_flamethrower": {
+  "type": "command",
+  "cmd": "givetm flamethrower {player}",
+  "cost": 250,
+  "label": "TM Flamethrower"
+ },
+ "m_fireblast": {
+  "type": "command",
+  "cmd": "givetm fireblast {player}",
+  "cost": 250,
+  "label": "TM Fire Blast"
+ },
+ "m_heatwave": {
+  "type": "command",
+  "cmd": "givetm heatwave {player}",
+  "cost": 250,
+  "label": "TM Heat Wave"
+ },
+ "m_overheat": {
+  "type": "command",
+  "cmd": "givetm overheat {player}",
+  "cost": 250,
+  "label": "TM Overheat"
+ },
+ "m_willowisp": {
+  "type": "command",
+  "cmd": "givetm willowisp {player}",
+  "cost": 250,
+  "label": "TM Will-O-Wisp"
+ },
+ "m_flareblitz": {
+  "type": "command",
+  "cmd": "givetm flareblitz {player}",
+  "cost": 250,
+  "label": "TM Flare Blitz"
+ },
+ "m_firepunch": {
+  "type": "command",
+  "cmd": "givetm firepunch {player}",
+  "cost": 250,
+  "label": "TM Fire Punch"
+ },
+ "m_sunnyday": {
+  "type": "command",
+  "cmd": "givetm sunnyday {player}",
+  "cost": 250,
+  "label": "TM Sunny Day"
+ },
+ "m_lavaplume": {
+  "type": "command",
+  "cmd": "givetm lavaplume {player}",
+  "cost": 250,
+  "label": "TM Lava Plume"
+ },
+ "m_surf": {
+  "type": "command",
+  "cmd": "givetm surf {player}",
+  "cost": 250,
+  "label": "TM Surf"
+ },
+ "m_hydropump": {
+  "type": "command",
+  "cmd": "givetm hydropump {player}",
+  "cost": 250,
+  "label": "TM Hydro Pump"
+ },
+ "m_scald": {
+  "type": "command",
+  "cmd": "givetm scald {player}",
+  "cost": 250,
+  "label": "TM Scald"
+ },
+ "m_waterfall": {
+  "type": "command",
+  "cmd": "givetm waterfall {player}",
+  "cost": 250,
+  "label": "TM Waterfall"
+ },
+ "m_aquajet": {
+  "type": "command",
+  "cmd": "givetm aquajet {player}",
+  "cost": 250,
+  "label": "TM Aqua Jet"
+ },
+ "m_raindance": {
+  "type": "command",
+  "cmd": "givetm raindance {player}",
+  "cost": 250,
+  "label": "TM Rain Dance"
+ },
+ "m_liquidation": {
+  "type": "command",
+  "cmd": "givetm liquidation {player}",
+  "cost": 250,
+  "label": "TM Liquidation"
+ },
+ "m_muddywater": {
+  "type": "command",
+  "cmd": "givetm muddywater {player}",
+  "cost": 250,
+  "label": "TM Muddy Water"
+ },
+ "m_aquatail": {
+  "type": "command",
+  "cmd": "givetm aquatail {player}",
+  "cost": 250,
+  "label": "TM Aqua Tail"
+ },
+ "m_energyball": {
+  "type": "command",
+  "cmd": "givetm energyball {player}",
+  "cost": 250,
+  "label": "TM Energy Ball"
+ },
+ "m_gigadrain": {
+  "type": "command",
+  "cmd": "givetm gigadrain {player}",
+  "cost": 250,
+  "label": "TM Giga Drain"
+ },
+ "m_leafstorm": {
+  "type": "command",
+  "cmd": "givetm leafstorm {player}",
+  "cost": 250,
+  "label": "TM Leaf Storm"
+ },
+ "m_woodhammer": {
+  "type": "command",
+  "cmd": "givetm woodhammer {player}",
+  "cost": 250,
+  "label": "TM Wood Hammer"
+ },
+ "m_seedbomb": {
+  "type": "command",
+  "cmd": "givetm seedbomb {player}",
+  "cost": 250,
+  "label": "TM Seed Bomb"
+ },
+ "m_grassknot": {
+  "type": "command",
+  "cmd": "givetm grassknot {player}",
+  "cost": 250,
+  "label": "TM Grass Knot"
+ },
+ "m_leechseed": {
+  "type": "command",
+  "cmd": "givetm leechseed {player}",
+  "cost": 250,
+  "label": "TM Leech Seed"
+ },
+ "m_spore": {
+  "type": "command",
+  "cmd": "givetm spore {player}",
+  "cost": 250,
+  "label": "TM Spore"
+ },
+ "m_solarbeam": {
+  "type": "command",
+  "cmd": "givetm solarbeam {player}",
+  "cost": 250,
+  "label": "TM Solar Beam"
+ },
+ "m_grassyglide": {
+  "type": "command",
+  "cmd": "givetm grassyglide {player}",
+  "cost": 250,
+  "label": "TM Grassy Glide"
+ },
+ "m_thunderbolt": {
+  "type": "command",
+  "cmd": "givetm thunderbolt {player}",
+  "cost": 250,
+  "label": "TM Thunderbolt"
+ },
+ "m_thunder": {
+  "type": "command",
+  "cmd": "givetm thunder {player}",
+  "cost": 250,
+  "label": "TM Thunder"
+ },
+ "m_voltswitch": {
+  "type": "command",
+  "cmd": "givetm voltswitch {player}",
+  "cost": 250,
+  "label": "TM Volt Switch"
+ },
+ "m_wildcharge": {
+  "type": "command",
+  "cmd": "givetm wildcharge {player}",
+  "cost": 250,
+  "label": "TM Wild Charge"
+ },
+ "m_thunderwave": {
+  "type": "command",
+  "cmd": "givetm thunderwave {player}",
+  "cost": 250,
+  "label": "TM Thunder Wave"
+ },
+ "m_discharge": {
+  "type": "command",
+  "cmd": "givetm discharge {player}",
+  "cost": 250,
+  "label": "TM Discharge"
+ },
+ "m_electroweb": {
+  "type": "command",
+  "cmd": "givetm electroweb {player}",
+  "cost": 250,
+  "label": "TM Electroweb"
+ },
+ "m_eerieimpulse": {
+  "type": "command",
+  "cmd": "givetm eerieimpulse {player}",
+  "cost": 250,
+  "label": "TM Eerie Impulse"
+ },
+ "m_chargebeam": {
+  "type": "command",
+  "cmd": "givetm chargebeam {player}",
+  "cost": 250,
+  "label": "TM Charge Beam"
+ },
+ "m_electricterrain": {
+  "type": "command",
+  "cmd": "givetm electricterrain {player}",
+  "cost": 250,
+  "label": "TM Electric Terrain"
+ },
+ "m_icebeam": {
+  "type": "command",
+  "cmd": "givetm icebeam {player}",
+  "cost": 250,
+  "label": "TM Ice Beam"
+ },
+ "m_blizzard": {
+  "type": "command",
+  "cmd": "givetm blizzard {player}",
+  "cost": 250,
+  "label": "TM Blizzard"
+ },
+ "m_icepunch": {
+  "type": "command",
+  "cmd": "givetm icepunch {player}",
+  "cost": 250,
+  "label": "TM Ice Punch"
+ },
+ "m_iciclecrash": {
+  "type": "command",
+  "cmd": "givetm iciclecrash {player}",
+  "cost": 250,
+  "label": "TM Icicle Crash"
+ },
+ "m_iceshard": {
+  "type": "command",
+  "cmd": "givetm iceshard {player}",
+  "cost": 250,
+  "label": "TM Ice Shard"
+ },
+ "m_auroraveil": {
+  "type": "command",
+  "cmd": "givetm auroraveil {player}",
+  "cost": 250,
+  "label": "TM Aurora Veil"
+ },
+ "m_snowscape": {
+  "type": "command",
+  "cmd": "givetm snowscape {player}",
+  "cost": 250,
+  "label": "TM Snowscape"
+ },
+ "m_freezedry": {
+  "type": "command",
+  "cmd": "givetm freezedry {player}",
+  "cost": 250,
+  "label": "TM Freeze-Dry"
+ },
+ "m_avalanche": {
+  "type": "command",
+  "cmd": "givetm avalanche {player}",
+  "cost": 250,
+  "label": "TM Avalanche"
+ },
+ "m_closecombat": {
+  "type": "command",
+  "cmd": "givetm closecombat {player}",
+  "cost": 250,
+  "label": "TM Close Combat"
+ },
+ "m_aurasphere": {
+  "type": "command",
+  "cmd": "givetm aurasphere {player}",
+  "cost": 250,
+  "label": "TM Aura Sphere"
+ },
+ "m_drainpunch": {
+  "type": "command",
+  "cmd": "givetm drainpunch {player}",
+  "cost": 250,
+  "label": "TM Drain Punch"
+ },
+ "m_brickbreak": {
+  "type": "command",
+  "cmd": "givetm brickbreak {player}",
+  "cost": 250,
+  "label": "TM Brick Break"
+ },
+ "m_focusblast": {
+  "type": "command",
+  "cmd": "givetm focusblast {player}",
+  "cost": 250,
+  "label": "TM Focus Blast"
+ },
+ "m_superpower": {
+  "type": "command",
+  "cmd": "givetm superpower {player}",
+  "cost": 250,
+  "label": "TM Superpower"
+ },
+ "m_machpunch": {
+  "type": "command",
+  "cmd": "givetm machpunch {player}",
+  "cost": 250,
+  "label": "TM Mach Punch"
+ },
+ "m_bulkup": {
+  "type": "command",
+  "cmd": "givetm bulkup {player}",
+  "cost": 250,
+  "label": "TM Bulk Up"
+ },
+ "m_lowkick": {
+  "type": "command",
+  "cmd": "givetm lowkick {player}",
+  "cost": 250,
+  "label": "TM Low Kick"
+ },
+ "m_bodypress": {
+  "type": "command",
+  "cmd": "givetm bodypress {player}",
+  "cost": 250,
+  "label": "TM Body Press"
+ },
+ "m_sludgebomb": {
+  "type": "command",
+  "cmd": "givetm sludgebomb {player}",
+  "cost": 250,
+  "label": "TM Sludge Bomb"
+ },
+ "m_sludgewave": {
+  "type": "command",
+  "cmd": "givetm sludgewave {player}",
+  "cost": 250,
+  "label": "TM Sludge Wave"
+ },
+ "m_gunkshot": {
+  "type": "command",
+  "cmd": "givetm gunkshot {player}",
+  "cost": 250,
+  "label": "TM Gunk Shot"
+ },
+ "m_toxic": {
+  "type": "command",
+  "cmd": "givetm toxic {player}",
+  "cost": 250,
+  "label": "TM Toxic"
+ },
+ "m_poisonjab": {
+  "type": "command",
+  "cmd": "givetm poisonjab {player}",
+  "cost": 250,
+  "label": "TM Poison Jab"
+ },
+ "m_toxicspikes": {
+  "type": "command",
+  "cmd": "givetm toxicspikes {player}",
+  "cost": 250,
+  "label": "TM Toxic Spikes"
+ },
+ "m_venoshock": {
+  "type": "command",
+  "cmd": "givetm venoshock {player}",
+  "cost": 250,
+  "label": "TM Venoshock"
+ },
+ "m_acidspray": {
+  "type": "command",
+  "cmd": "givetm acidspray {player}",
+  "cost": 250,
+  "label": "TM Acid Spray"
+ },
+ "m_crosspoison": {
+  "type": "command",
+  "cmd": "givetm crosspoison {player}",
+  "cost": 250,
+  "label": "TM Cross Poison"
+ },
+ "m_earthquake": {
+  "type": "command",
+  "cmd": "givetm earthquake {player}",
+  "cost": 250,
+  "label": "TM Earthquake"
+ },
+ "m_earthpower": {
+  "type": "command",
+  "cmd": "givetm earthpower {player}",
+  "cost": 250,
+  "label": "TM Earth Power"
+ },
+ "m_highhorsepower": {
+  "type": "command",
+  "cmd": "givetm highhorsepower {player}",
+  "cost": 250,
+  "label": "TM High Horsepower"
+ },
+ "m_drillrun": {
+  "type": "command",
+  "cmd": "givetm drillrun {player}",
+  "cost": 250,
+  "label": "TM Drill Run"
+ },
+ "m_stompingtantrum": {
+  "type": "command",
+  "cmd": "givetm stompingtantrum {player}",
+  "cost": 250,
+  "label": "TM Stomping Tantrum"
+ },
+ "m_bulldoze": {
+  "type": "command",
+  "cmd": "givetm bulldoze {player}",
+  "cost": 250,
+  "label": "TM Bulldoze"
+ },
+ "m_scorchingsands": {
+  "type": "command",
+  "cmd": "givetm scorchingsands {player}",
+  "cost": 250,
+  "label": "TM Scorching Sands"
+ },
+ "m_mudslap": {
+  "type": "command",
+  "cmd": "givetm mudslap {player}",
+  "cost": 250,
+  "label": "TM Mud-Slap"
+ },
+ "m_spikes": {
+  "type": "command",
+  "cmd": "givetm spikes {player}",
+  "cost": 250,
+  "label": "TM Spikes"
+ },
+ "m_sandtomb": {
+  "type": "command",
+  "cmd": "givetm sandtomb {player}",
+  "cost": 250,
+  "label": "TM Sand Tomb"
+ },
+ "m_hurricane": {
+  "type": "command",
+  "cmd": "givetm hurricane {player}",
+  "cost": 250,
+  "label": "TM Hurricane"
+ },
+ "m_bravebird": {
+  "type": "command",
+  "cmd": "givetm bravebird {player}",
+  "cost": 250,
+  "label": "TM Brave Bird"
+ },
+ "m_airslash": {
+  "type": "command",
+  "cmd": "givetm airslash {player}",
+  "cost": 250,
+  "label": "TM Air Slash"
+ },
+ "m_acrobatics": {
+  "type": "command",
+  "cmd": "givetm acrobatics {player}",
+  "cost": 250,
+  "label": "TM Acrobatics"
+ },
+ "m_tailwind": {
+  "type": "command",
+  "cmd": "givetm tailwind {player}",
+  "cost": 250,
+  "label": "TM Tailwind"
+ },
+ "m_roost": {
+  "type": "command",
+  "cmd": "givetm roost {player}",
+  "cost": 250,
+  "label": "TM Roost"
+ },
+ "m_dualwingbeat": {
+  "type": "command",
+  "cmd": "givetm dualwingbeat {player}",
+  "cost": 250,
+  "label": "TM Dual Wingbeat"
+ },
+ "m_aerialace": {
+  "type": "command",
+  "cmd": "givetm aerialace {player}",
+  "cost": 250,
+  "label": "TM Aerial Ace"
+ },
+ "m_fly": {
+  "type": "command",
+  "cmd": "givetm fly {player}",
+  "cost": 250,
+  "label": "TM Fly"
+ },
+ "m_defog": {
+  "type": "command",
+  "cmd": "givetm defog {player}",
+  "cost": 250,
+  "label": "TM Defog"
+ },
+ "m_psychic": {
+  "type": "command",
+  "cmd": "givetm psychic {player}",
+  "cost": 250,
+  "label": "TM Psychic"
+ },
+ "m_psyshock": {
+  "type": "command",
+  "cmd": "givetm psyshock {player}",
+  "cost": 250,
+  "label": "TM Psyshock"
+ },
+ "m_calmmind": {
+  "type": "command",
+  "cmd": "givetm calmmind {player}",
+  "cost": 250,
+  "label": "TM Calm Mind"
+ },
+ "m_trickroom": {
+  "type": "command",
+  "cmd": "givetm trickroom {player}",
+  "cost": 250,
+  "label": "TM Trick Room"
+ },
+ "m_zenheadbutt": {
+  "type": "command",
+  "cmd": "givetm zenheadbutt {player}",
+  "cost": 250,
+  "label": "TM Zen Headbutt"
+ },
+ "m_expandingforce": {
+  "type": "command",
+  "cmd": "givetm expandingforce {player}",
+  "cost": 250,
+  "label": "TM Expanding Force"
+ },
+ "m_psychicnoise": {
+  "type": "command",
+  "cmd": "givetm psychicnoise {player}",
+  "cost": 250,
+  "label": "TM Psychic Noise"
+ },
+ "m_reflect": {
+  "type": "command",
+  "cmd": "givetm reflect {player}",
+  "cost": 250,
+  "label": "TM Reflect"
+ },
+ "m_lightscreen": {
+  "type": "command",
+  "cmd": "givetm lightscreen {player}",
+  "cost": 250,
+  "label": "TM Light Screen"
+ },
+ "m_psychicterrain": {
+  "type": "command",
+  "cmd": "givetm psychicterrain {player}",
+  "cost": 250,
+  "label": "TM Psychic Terrain"
+ },
+ "m_uturn": {
+  "type": "command",
+  "cmd": "givetm uturn {player}",
+  "cost": 250,
+  "label": "TM U-turn"
+ },
+ "m_bugbuzz": {
+  "type": "command",
+  "cmd": "givetm bugbuzz {player}",
+  "cost": 250,
+  "label": "TM Bug Buzz"
+ },
+ "m_xscissor": {
+  "type": "command",
+  "cmd": "givetm xscissor {player}",
+  "cost": 250,
+  "label": "TM X-Scissor"
+ },
+ "m_leechlife": {
+  "type": "command",
+  "cmd": "givetm leechlife {player}",
+  "cost": 250,
+  "label": "TM Leech Life"
+ },
+ "m_signalbeam": {
+  "type": "command",
+  "cmd": "givetm signalbeam {player}",
+  "cost": 250,
+  "label": "TM Signal Beam"
+ },
+ "m_pollenpuff": {
+  "type": "command",
+  "cmd": "givetm pollenpuff {player}",
+  "cost": 250,
+  "label": "TM Pollen Puff"
+ },
+ "m_lunge": {
+  "type": "command",
+  "cmd": "givetm lunge {player}",
+  "cost": 250,
+  "label": "TM Lunge"
+ },
+ "m_stickyweb": {
+  "type": "command",
+  "cmd": "givetm stickyweb {player}",
+  "cost": 250,
+  "label": "TM Sticky Web"
+ },
+ "m_skittersmack": {
+  "type": "command",
+  "cmd": "givetm skittersmack {player}",
+  "cost": 250,
+  "label": "TM Skitter Smack"
+ },
+ "m_stoneedge": {
+  "type": "command",
+  "cmd": "givetm stoneedge {player}",
+  "cost": 250,
+  "label": "TM Stone Edge"
+ },
+ "m_rockslide": {
+  "type": "command",
+  "cmd": "givetm rockslide {player}",
+  "cost": 250,
+  "label": "TM Rock Slide"
+ },
+ "m_powergem": {
+  "type": "command",
+  "cmd": "givetm powergem {player}",
+  "cost": 250,
+  "label": "TM Power Gem"
+ },
+ "m_rockblast": {
+  "type": "command",
+  "cmd": "givetm rockblast {player}",
+  "cost": 250,
+  "label": "TM Rock Blast"
+ },
+ "m_rockpolish": {
+  "type": "command",
+  "cmd": "givetm rockpolish {player}",
+  "cost": 250,
+  "label": "TM Rock Polish"
+ },
+ "m_stealthrock": {
+  "type": "command",
+  "cmd": "givetm stealthrock {player}",
+  "cost": 250,
+  "label": "TM Stealth Rock"
+ },
+ "m_sandstorm": {
+  "type": "command",
+  "cmd": "givetm sandstorm {player}",
+  "cost": 250,
+  "label": "TM Sandstorm"
+ },
+ "m_accelerock": {
+  "type": "command",
+  "cmd": "givetm accelerock {player}",
+  "cost": 250,
+  "label": "TM Accelerock"
+ },
+ "m_smackdown": {
+  "type": "command",
+  "cmd": "givetm smackdown {player}",
+  "cost": 250,
+  "label": "TM Smack Down"
+ },
+ "m_ancientpower": {
+  "type": "command",
+  "cmd": "givetm ancientpower {player}",
+  "cost": 250,
+  "label": "TM Ancient Power"
+ },
+ "m_shadowball": {
+  "type": "command",
+  "cmd": "givetm shadowball {player}",
+  "cost": 250,
+  "label": "TM Shadow Ball"
+ },
+ "m_shadowclaw": {
+  "type": "command",
+  "cmd": "givetm shadowclaw {player}",
+  "cost": 250,
+  "label": "TM Shadow Claw"
+ },
+ "m_poltergeist": {
+  "type": "command",
+  "cmd": "givetm poltergeist {player}",
+  "cost": 250,
+  "label": "TM Poltergeist"
+ },
+ "m_hex": {
+  "type": "command",
+  "cmd": "givetm hex {player}",
+  "cost": 250,
+  "label": "TM Hex"
+ },
+ "m_shadowsneak": {
+  "type": "command",
+  "cmd": "givetm shadowsneak {player}",
+  "cost": 250,
+  "label": "TM Shadow Sneak"
+ },
+ "m_destinybond": {
+  "type": "command",
+  "cmd": "givetm destinybond {player}",
+  "cost": 250,
+  "label": "TM Destiny Bond"
+ },
+ "m_phantomforce": {
+  "type": "command",
+  "cmd": "givetm phantomforce {player}",
+  "cost": 250,
+  "label": "TM Phantom Force"
+ },
+ "m_confuseray": {
+  "type": "command",
+  "cmd": "givetm confuseray {player}",
+  "cost": 250,
+  "label": "TM Confuse Ray"
+ },
+ "m_nightshade": {
+  "type": "command",
+  "cmd": "givetm nightshade {player}",
+  "cost": 250,
+  "label": "TM Night Shade"
+ },
+ "m_dracometeor": {
+  "type": "command",
+  "cmd": "givetm dracometeor {player}",
+  "cost": 250,
+  "label": "TM Draco Meteor"
+ },
+ "m_dragonpulse": {
+  "type": "command",
+  "cmd": "givetm dragonpulse {player}",
+  "cost": 250,
+  "label": "TM Dragon Pulse"
+ },
+ "m_outrage": {
+  "type": "command",
+  "cmd": "givetm outrage {player}",
+  "cost": 250,
+  "label": "TM Outrage"
+ },
+ "m_dragonclaw": {
+  "type": "command",
+  "cmd": "givetm dragonclaw {player}",
+  "cost": 250,
+  "label": "TM Dragon Claw"
+ },
+ "m_dragondance": {
+  "type": "command",
+  "cmd": "givetm dragondance {player}",
+  "cost": 250,
+  "label": "TM Dragon Dance"
+ },
+ "m_dragontail": {
+  "type": "command",
+  "cmd": "givetm dragontail {player}",
+  "cost": 250,
+  "label": "TM Dragon Tail"
+ },
+ "m_scaleshot": {
+  "type": "command",
+  "cmd": "givetm scaleshot {player}",
+  "cost": 250,
+  "label": "TM Scale Shot"
+ },
+ "m_dragonrush": {
+  "type": "command",
+  "cmd": "givetm dragonrush {player}",
+  "cost": 250,
+  "label": "TM Dragon Rush"
+ },
+ "m_twister": {
+  "type": "command",
+  "cmd": "givetm twister {player}",
+  "cost": 250,
+  "label": "TM Twister"
+ },
+ "m_darkpulse": {
+  "type": "command",
+  "cmd": "givetm darkpulse {player}",
+  "cost": 250,
+  "label": "TM Dark Pulse"
+ },
+ "m_knockoff": {
+  "type": "command",
+  "cmd": "givetm knockoff {player}",
+  "cost": 250,
+  "label": "TM Knock Off"
+ },
+ "m_suckerpunch": {
+  "type": "command",
+  "cmd": "givetm suckerpunch {player}",
+  "cost": 250,
+  "label": "TM Sucker Punch"
+ },
+ "m_crunch": {
+  "type": "command",
+  "cmd": "givetm crunch {player}",
+  "cost": 250,
+  "label": "TM Crunch"
+ },
+ "m_foulplay": {
+  "type": "command",
+  "cmd": "givetm foulplay {player}",
+  "cost": 250,
+  "label": "TM Foul Play"
+ },
+ "m_taunt": {
+  "type": "command",
+  "cmd": "givetm taunt {player}",
+  "cost": 250,
+  "label": "TM Taunt"
+ },
+ "m_partingshot": {
+  "type": "command",
+  "cmd": "givetm partingshot {player}",
+  "cost": 250,
+  "label": "TM Parting Shot"
+ },
+ "m_nastyplot": {
+  "type": "command",
+  "cmd": "givetm nastyplot {player}",
+  "cost": 250,
+  "label": "TM Nasty Plot"
+ },
+ "m_snarl": {
+  "type": "command",
+  "cmd": "givetm snarl {player}",
+  "cost": 250,
+  "label": "TM Snarl"
+ },
+ "m_throatchop": {
+  "type": "command",
+  "cmd": "givetm throatchop {player}",
+  "cost": 250,
+  "label": "TM Throat Chop"
+ },
+ "m_flashcannon": {
+  "type": "command",
+  "cmd": "givetm flashcannon {player}",
+  "cost": 250,
+  "label": "TM Flash Cannon"
+ },
+ "m_ironhead": {
+  "type": "command",
+  "cmd": "givetm ironhead {player}",
+  "cost": 250,
+  "label": "TM Iron Head"
+ },
+ "m_bulletpunch": {
+  "type": "command",
+  "cmd": "givetm bulletpunch {player}",
+  "cost": 250,
+  "label": "TM Bullet Punch"
+ },
+ "m_meteormash": {
+  "type": "command",
+  "cmd": "givetm meteormash {player}",
+  "cost": 250,
+  "label": "TM Meteor Mash"
+ },
+ "m_irondefense": {
+  "type": "command",
+  "cmd": "givetm irondefense {player}",
+  "cost": 250,
+  "label": "TM Iron Defense"
+ },
+ "m_gyroball": {
+  "type": "command",
+  "cmd": "givetm gyroball {player}",
+  "cost": 250,
+  "label": "TM Gyro Ball"
+ },
+ "m_steelbeam": {
+  "type": "command",
+  "cmd": "givetm steelbeam {player}",
+  "cost": 250,
+  "label": "TM Steel Beam"
+ },
+ "m_heavyslam": {
+  "type": "command",
+  "cmd": "givetm heavyslam {player}",
+  "cost": 250,
+  "label": "TM Heavy Slam"
+ },
+ "m_autotomize": {
+  "type": "command",
+  "cmd": "givetm autotomize {player}",
+  "cost": 250,
+  "label": "TM Autotomize"
+ },
+ "m_moonblast": {
+  "type": "command",
+  "cmd": "givetm moonblast {player}",
+  "cost": 250,
+  "label": "TM Moonblast"
+ },
+ "m_playrough": {
+  "type": "command",
+  "cmd": "givetm playrough {player}",
+  "cost": 250,
+  "label": "TM Play Rough"
+ },
+ "m_dazzlinggleam": {
+  "type": "command",
+  "cmd": "givetm dazzlinggleam {player}",
+  "cost": 250,
+  "label": "TM Dazzling Gleam"
+ },
+ "m_drainingkiss": {
+  "type": "command",
+  "cmd": "givetm drainingkiss {player}",
+  "cost": 250,
+  "label": "TM Draining Kiss"
+ },
+ "m_mistyterrain": {
+  "type": "command",
+  "cmd": "givetm mistyterrain {player}",
+  "cost": 250,
+  "label": "TM Misty Terrain"
+ },
+ "m_charm": {
+  "type": "command",
+  "cmd": "givetm charm {player}",
+  "cost": 250,
+  "label": "TM Charm"
+ },
+ "m_alluringvoice": {
+  "type": "command",
+  "cmd": "givetm alluringvoice {player}",
+  "cost": 250,
+  "label": "TM Alluring Voice"
+ },
+ "m_babydolleyes": {
+  "type": "command",
+  "cmd": "givetm babydolleyes {player}",
+  "cost": 250,
+  "label": "TM Baby-Doll Eyes"
+ },
+ "g_keystone": {
+  "type": "item",
+  "item": "mega_showdown:keystone",
+  "count": 1,
+  "cost": 800,
+  "label": "Keystone"
+ },
+ "g_mega_bracelet_red": {
+  "type": "item",
+  "item": "mega_showdown:mega_bracelet_red",
+  "count": 1,
+  "cost": 1000,
+  "label": "Pulseira Vermelha"
+ },
+ "g_mega_bracelet_blue": {
+  "type": "item",
+  "item": "mega_showdown:mega_bracelet_blue",
+  "count": 1,
+  "cost": 1000,
+  "label": "Pulseira Azul"
+ },
+ "g_archie_anchor": {
+  "type": "item",
+  "item": "mega_showdown:archie_anchor",
+  "count": 1,
+  "cost": 1000,
+  "label": "Âncora do Archie"
+ },
+ "g_absolite": {
+  "type": "item",
+  "item": "mega_showdown:absolite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Absolite"
+ },
+ "g_ampharosite": {
+  "type": "item",
+  "item": "mega_showdown:ampharosite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Ampharosite"
+ },
+ "g_blastoisinite": {
+  "type": "item",
+  "item": "mega_showdown:blastoisinite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Blastoisinite"
+ },
+ "g_charizardite_y": {
+  "type": "item",
+  "item": "mega_showdown:charizardite_y",
+  "count": 1,
+  "cost": 1200,
+  "label": "Charizardite Y"
+ },
+ "g_heracronite": {
+  "type": "item",
+  "item": "mega_showdown:heracronite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Heracronite"
+ },
+ "g_galladite": {
+  "type": "item",
+  "item": "mega_showdown:galladite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Galladite"
+ },
+ "g_medichamite": {
+  "type": "item",
+  "item": "mega_showdown:medichamite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Medichamite"
+ },
+ "g_salamencite": {
+  "type": "item",
+  "item": "mega_showdown:salamencite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Salamencite"
+ },
+ "g_swampertite": {
+  "type": "item",
+  "item": "mega_showdown:swampertite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Swampertite"
+ },
+ "g_clefablite": {
+  "type": "item",
+  "item": "mega_showdown:clefablite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Clefablite"
+ },
+ "g_emboarite": {
+  "type": "item",
+  "item": "mega_showdown:emboarite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Emboarite"
+ },
+ "g_greninjite": {
+  "type": "item",
+  "item": "mega_showdown:greninjite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Greninjite"
+ },
+ "g_skarmorite": {
+  "type": "item",
+  "item": "mega_showdown:skarmorite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Skarmorite"
+ },
+ "g_scolipite": {
+  "type": "item",
+  "item": "mega_showdown:scolipite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Scolipite"
+ },
+ "g_falinksite": {
+  "type": "item",
+  "item": "mega_showdown:falinksite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Falinksite"
+ },
+ "g_venusaurite": {
+  "type": "item",
+  "item": "mega_showdown:venusaurite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Venusaurite"
+ },
+ "g_charizardite_x": {
+  "type": "item",
+  "item": "mega_showdown:charizardite_x",
+  "count": 1,
+  "cost": 1200,
+  "label": "Charizardite X"
+ },
+ "g_gengarite": {
+  "type": "item",
+  "item": "mega_showdown:gengarite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Gengarite"
+ },
+ "g_kangaskhanite": {
+  "type": "item",
+  "item": "mega_showdown:kangaskhanite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Kangaskhanite"
+ },
+ "g_gyaradosite": {
+  "type": "item",
+  "item": "mega_showdown:gyaradosite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Gyaradosite"
+ },
+ "g_aerodactylite": {
+  "type": "item",
+  "item": "mega_showdown:aerodactylite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Aerodactylite"
+ },
+ "g_pinsirite": {
+  "type": "item",
+  "item": "mega_showdown:pinsirite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Pinsirite"
+ },
+ "g_alakazite": {
+  "type": "item",
+  "item": "mega_showdown:alakazite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Alakazite"
+ },
+ "g_slowbronite": {
+  "type": "item",
+  "item": "mega_showdown:slowbronite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Slowbronite"
+ },
+ "g_gardevoirite": {
+  "type": "item",
+  "item": "mega_showdown:gardevoirite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Gardevoirite"
+ },
+ "g_banettite": {
+  "type": "item",
+  "item": "mega_showdown:banettite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Banettite"
+ },
+ "g_tyranitarite": {
+  "type": "item",
+  "item": "mega_showdown:tyranitarite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Tyranitarite"
+ },
+ "g_scizorite": {
+  "type": "item",
+  "item": "mega_showdown:scizorite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Scizorite"
+ },
+ "g_sablenite": {
+  "type": "item",
+  "item": "mega_showdown:sablenite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Sablenite"
+ },
+ "g_mawilite": {
+  "type": "item",
+  "item": "mega_showdown:mawilite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Mawilite"
+ },
+ "g_aggronite": {
+  "type": "item",
+  "item": "mega_showdown:aggronite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Aggronite"
+ },
+ "g_manectite": {
+  "type": "item",
+  "item": "mega_showdown:manectite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Manectite"
+ },
+ "g_sharpedonite": {
+  "type": "item",
+  "item": "mega_showdown:sharpedonite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Sharpedonite"
+ },
+ "g_cameruptite": {
+  "type": "item",
+  "item": "mega_showdown:cameruptite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Cameruptite"
+ },
+ "g_altarianite": {
+  "type": "item",
+  "item": "mega_showdown:altarianite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Altarianite"
+ },
+ "g_glalitite": {
+  "type": "item",
+  "item": "mega_showdown:glalitite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Glalitite"
+ },
+ "g_lopunnite": {
+  "type": "item",
+  "item": "mega_showdown:lopunnite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Lopunnite"
+ },
+ "g_lucarionite": {
+  "type": "item",
+  "item": "mega_showdown:lucarionite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Lucarionite"
+ },
+ "g_abomasite": {
+  "type": "item",
+  "item": "mega_showdown:abomasite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Abomasite"
+ },
+ "g_audinite": {
+  "type": "item",
+  "item": "mega_showdown:audinite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Audinite"
+ },
+ "g_beedrillite": {
+  "type": "item",
+  "item": "mega_showdown:beedrillite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Beedrillite"
+ },
+ "g_pidgeotite": {
+  "type": "item",
+  "item": "mega_showdown:pidgeotite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Pidgeotite"
+ },
+ "g_latiasite": {
+  "type": "item",
+  "item": "mega_showdown:latiasite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Latiasite"
+ },
+ "g_latiosite": {
+  "type": "item",
+  "item": "mega_showdown:latiosite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Latiosite"
+ },
+ "g_blazikenite": {
+  "type": "item",
+  "item": "mega_showdown:blazikenite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Blazikenite"
+ },
+ "g_houndoominite": {
+  "type": "item",
+  "item": "mega_showdown:houndoominite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Houndoominite"
+ },
+ "g_sceptilite": {
+  "type": "item",
+  "item": "mega_showdown:sceptilite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Sceptilite"
+ },
+ "g_steelixite": {
+  "type": "item",
+  "item": "mega_showdown:steelixite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Steelixite"
+ },
+ "g_mewtwonite_x": {
+  "type": "item",
+  "item": "mega_showdown:mewtwonite_x",
+  "count": 1,
+  "cost": 1200,
+  "label": "Mewtwonite X"
+ },
+ "g_mewtwonite_y": {
+  "type": "item",
+  "item": "mega_showdown:mewtwonite_y",
+  "count": 1,
+  "cost": 1200,
+  "label": "Mewtwonite Y"
+ },
+ "g_garchompite": {
+  "type": "item",
+  "item": "mega_showdown:garchompite",
+  "count": 1,
+  "cost": 1200,
+  "label": "Garchompite"
+ }
+}
